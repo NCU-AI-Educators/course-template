@@ -16,7 +16,7 @@
 ├── course.yaml       # 课程元数据 (名称, 讲师, ID)
 ├── syllabus.md       # 教学大纲
 ├── content/          # 章节内容
-│   ├── module1/
+│   ├── chapter1/
 │   │   ├── lesson1.md
 │   │   └── assets/
 ├── knowledge_base/   # RAG 知识库 (PDFs, TXTs)
